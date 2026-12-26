@@ -1,0 +1,31 @@
+{
+  "best_model": "CalibratedLinearSVC",
+  "threshold": 0.5,
+  "cv_comparison": {
+    "MultinomialNB": {
+      "mean_f1": 0.9519,
+      "std_f1": 0.0077
+    },
+    "ComplementNB": {
+      "mean_f1": 0.9583,
+      "std_f1": 0.0065
+    },
+    "LogisticRegression": {
+      "mean_f1": 0.9601,
+      "std_f1": 0.0072
+    },
+    "CalibratedLinearSVC": {
+      "mean_f1": 0.977,
+      "std_f1": 0.0057
+    }
+  },
+  "test_metrics": {
+    "precision": 0.9695,
+    "recall": 0.9761,
+    "f1": 0.9728,
+    "roc_auc": 0.998,
+    "pr_auc": 0.9947
+  },
+  "train_size": 3994,
+  "test_size": 999
+}
